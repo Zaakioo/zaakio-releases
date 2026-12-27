@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "id": "hajez",
+      "name": "Hajez",
+      "description": "حظر المواقع والتطبيقات",
+      "version": "0.1.0",
+      "productName": "Hajez",
+      "exe": "hajez.exe",
+      "url": "https://github.com/Zaakioo/zaakio-releases/releases/download/Hagez/Hajez_0.1.0_x64-setup.exe",
+      "sha256": "07c9facea8065f6bc79728cd1965bac593e8af319fb10473a227b3c40c3f730f"
+    }
+  ]
+}
